@@ -7,3 +7,7 @@
 # bootstrap это хорошо
 
 ![](https://sun9-67.userapi.com/impg/gEg9HFa1ngV37GGZVh8sYMWgqSGYVY3Bjd_2nA/Zeg9K7JCPtQ.jpg?size=1149x252&quality=96&sign=fa21b71d316d9825f6235414dbb0e724&type=album)
+
+# django shell это тоже хорошо
+
+![](https://sun9-31.userapi.com/impg/omoudbi0lVZg6V0UyU3Hc6i3qjclFKHhu08g_g/KTHYBUTRtHY.jpg?size=647x167&quality=96&sign=0cf3a5eb1f766dc587aa0df411182fbd&type=album)

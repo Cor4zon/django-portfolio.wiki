@@ -11,3 +11,8 @@
 # django shell это тоже хорошо
 
 ![](https://sun9-31.userapi.com/impg/omoudbi0lVZg6V0UyU3Hc6i3qjclFKHhu08g_g/KTHYBUTRtHY.jpg?size=647x167&quality=96&sign=0cf3a5eb1f766dc587aa0df411182fbd&type=album)
+
+
+## django template syntax
+
+![](https://sun9-12.userapi.com/impg/0K7bGqPPnwBAfPI0rwVIFldQWNykQKDcT7COdg/rG2A79lD57A.jpg?size=944x87&quality=96&sign=fe48c14cbd416fa8bfb5fec6f7892b12&type=album)

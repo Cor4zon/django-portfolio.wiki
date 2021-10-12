@@ -1,3 +1,5 @@
+[video lesson](https://realpython.com/lessons/noreversematch-debugging/)
+
 ![](https://sun9-73.userapi.com/impg/3UBmc-h_ldTI5vxpzTdbWMkaA1SL5wCdUYzJuw/5bk7zt_TIGs.jpg?size=1117x515&quality=96&sign=b340a42bb48d1f25c06a982c118a781d&type=album)
 
 ![](https://sun9-40.userapi.com/impg/gerEW17KGBX_ZfNeVLKC_EsLsgHwpAR5_tHlKA/4H9U0ST_vfc.jpg?size=1136x547&quality=96&sign=9ce6d3654aba18e9712aa47e26ca2065&type=album)

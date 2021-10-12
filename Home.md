@@ -2,3 +2,8 @@
 
 
 ![](https://sun9-55.userapi.com/impg/lKZv12-zKyRTJVWr3a26Cct4lBOpeJXz4yVuUA/xkw7Xg-N_Uo.jpg?size=1180x442&quality=96&sign=1e3a38350e09c36bfb525d3b50623cf5&type=album)
+
+
+# bootstrap это хорошо
+
+![](https://sun9-67.userapi.com/impg/gEg9HFa1ngV37GGZVh8sYMWgqSGYVY3Bjd_2nA/Zeg9K7JCPtQ.jpg?size=1149x252&quality=96&sign=fa21b71d316d9825f6235414dbb0e724&type=album)

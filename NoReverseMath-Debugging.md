@@ -8,3 +8,8 @@
 
 
 ![](https://sun9-53.userapi.com/impg/txsxq6iHIVBbOzhsWoklsutTZ4eILorf32dUgg/fFT8KreApI0.jpg?size=1101x518&quality=96&sign=7ab7f1730f7a9aded186faa9ae9b6d23&type=album)
+
+
+#Summary
+
+![](https://sun9-11.userapi.com/impg/7Ko5AFhg1csBxHUVdZjh1UzjRPauuojDqkey8w/5bQVSQYHT2Q.jpg?size=1128x518&quality=96&sign=fed347906edc0cf19467ed23cd8e4fae&type=album)

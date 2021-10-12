@@ -1,4 +1,4 @@
-[video lesson](https://realpython.com/lessons/noreversematch-debugging/)
+#[video lesson](https://realpython.com/lessons/noreversematch-debugging/)
 
 ![](https://sun9-73.userapi.com/impg/3UBmc-h_ldTI5vxpzTdbWMkaA1SL5wCdUYzJuw/5bk7zt_TIGs.jpg?size=1117x515&quality=96&sign=b340a42bb48d1f25c06a982c118a781d&type=album)
 

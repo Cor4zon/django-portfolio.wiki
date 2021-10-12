@@ -16,3 +16,8 @@
 ## django template syntax
 
 ![](https://sun9-12.userapi.com/impg/0K7bGqPPnwBAfPI0rwVIFldQWNykQKDcT7COdg/rG2A79lD57A.jpg?size=944x87&quality=96&sign=fe48c14cbd416fa8bfb5fec6f7892b12&type=album)
+
+
+## how to link two templates
+
+![](https://sun9-3.userapi.com/impg/6loLwUNFtRvMF_1KqT4Hwl9_KeUff4GbV7AXKw/CeF6eRJP9XM.jpg?size=1099x354&quality=96&sign=4e92c035b2a5d8c765e75465e672c58a&type=album)
